@@ -6,6 +6,7 @@
 **Gratuitas**
 
 [GLPI](GLPI) <br>
+[Zendesk](https://www.zendesk.com.br/customer-experience/training/) <br>
 
 
 **Artigos**
