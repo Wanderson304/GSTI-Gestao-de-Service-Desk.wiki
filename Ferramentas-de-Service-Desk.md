@@ -3,10 +3,16 @@
 **Pagas**
 
 
-**Gratuitas**
+**Gestão de chamados**
 
 [GLPI](GLPI) <br>
 [Zendesk](https://www.zendesk.com.br/customer-experience/training/) <br>
 
+**Artigos**
+
+**Acesso remoto**
+
+[Teamviewe](https://www.teamviewer.com/pt-br/download/mac-os/) <br>
+[VNC]() <br>
 
 **Artigos**
